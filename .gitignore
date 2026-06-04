@@ -1,0 +1,22 @@
+# Respaldos y archivos de base de datos (no versionar)
+*.bak
+*.trn
+*.mdf
+*.ldf
+*.ndf
+
+# Carpetas locales de respaldo / snapshots de replicacion
+/Backups/
+/ReplData/
+
+# Archivos temporales de SSMS / Visual Studio
+*.user
+*.suo
+.vs/
+bin/
+obj/
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
